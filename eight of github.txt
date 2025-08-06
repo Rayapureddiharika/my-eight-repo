@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>CSS borders<?title>
+<style>
+<div{
+border- style: dashed;
+border-colour: dark pink;
+border-width:5px;
+padding:20px;
+}
+</style>
+</head>
+<body>
+<div>
+<h1>CSS Borders/h1>
+<p>in this page you will learn about to set borders.!!!</p>
+</div>
+</body>
+</html>
+
+  
